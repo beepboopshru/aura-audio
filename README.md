@@ -1,5 +1,7 @@
 # Aura Audio
 
+https://aura-audio.vercel.app/
+
 This is a Next.js web application for Aura Audio, a fictional online store for premium headphones. The application is built with Next.js, React, Tailwind CSS, and Genkit for AI-powered product recommendations.
 
 ## Features
