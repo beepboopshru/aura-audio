@@ -13,22 +13,22 @@ export const products: Product[] = [
     name: 'SoundWave Pro',
     description: 'Our flagship model with industry-leading noise cancellation and premium sound quality.',
     price: 299.99,
-    image: 'https://picsum.photos/seed/picsum1/600/600',
-    aiHint: 'professional headphones',
+    image: 'https://picsum.photos/seed/headphone1/600/600',
+    aiHint: 'dark headphones',
   },
   {
     name: 'SoundWave Sport',
     description: 'Sweat-resistant and secure-fit headphones designed for your active lifestyle.',
     price: 199.99,
-    image: 'https://picsum.photos/seed/picsum2/600/600',
-    aiHint: 'sport earbuds',
+    image: 'https://picsum.photos/seed/headphone2/600/600',
+    aiHint: 'black earbuds',
   },
   {
     name: 'SoundWave Lite',
     description: 'Lightweight, comfortable, and affordable without compromising on sound quality.',
     price: 129.99,
-    image: 'https://picsum.photos/seed/picsum3/600/600',
-    aiHint: 'casual headphones',
+    image: 'https://picsum.photos/seed/headphone3/600/600',
+    aiHint: 'stylish headphones',
   },
 ];
 
